@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Data (large files)
+data/raw/
+data/processed/
+
+# Models
+outputs/
+models/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Mac
+.DS_Store
